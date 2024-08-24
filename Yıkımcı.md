@@ -1,0 +1,3 @@
+# Yıkımcı: Bina Yıkımı ve Yıkım Firması Hizmetleri
+
+Bir [yıkımcı](https://www.aksuyikim.com/yikimci/), uzmanlığı ve deneyimiyle bina yıkımı alanında hizmet veren profesyoneldir. Bina yıkımı süreci, sadece bir yapıyı yıkmakla kalmaz; aynı zamanda bu süreçte güvenlik, çevresel etkiler ve yasal düzenlemeler gibi önemli faktörler de dikkate alınır. Yıkım firması, bu zorlu sürecin her aşamasını titizlikle planlar ve uygular.
